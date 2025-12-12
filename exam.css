@@ -1,0 +1,59 @@
+body {
+    background-color: antiquewhite;
+}
+
+header h1{
+    text-align: center;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.question, .question ul, .question h2 {
+    justify-self: center;
+}
+
+.question ul {
+    list-style: none;
+}
+
+.question {
+    grid-column: 2;
+    border: solid black 2px;
+    margin: 10px;
+    padding: 10px;
+    height: 250px;
+    width: 350px;
+    display: grid;
+    justify-items: center;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    justify-content: space-evenly;
+    border-radius: 15%;
+    background-color: aliceblue;
+}
+
+.question p {
+    text-align: center;
+}
+
+button {
+    grid-column: 2;
+    width: 100px;
+    margin: 10px;
+    padding: 10px;
+    justify-self: center;
+    height: 50px;
+    border: solid black 2px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: darkgray;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+}
